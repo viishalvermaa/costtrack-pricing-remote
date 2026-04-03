@@ -1,0 +1,82 @@
+{
+  "gpt-5.4-pro": {
+    "input": 0.00003,
+    "output": 0.00018
+  },
+  "gpt-5.4": {
+    "input": 0.0000025,
+    "output": 0.000015
+  },
+  "gpt-5.4-mini": {
+    "input": 0.00000075,
+    "output": 0.0000045
+  },
+  "gpt-5.4-nano": {
+    "input": 0.0000002,
+    "output": 0.00000125
+  },
+  "o1": {
+    "input": 0.000015,
+    "output": 0.00006
+  },
+  "o3": {
+    "input": 0.000002,
+    "output": 0.000008
+  },
+  "o4-mini": {
+    "input": 0.0000011,
+    "output": 0.0000044
+  },
+  "gpt-4o": {
+    "input": 0.0000025,
+    "output": 0.00001
+  },
+  "gpt-4o-mini": {
+    "input": 0.00000015,
+    "output": 0.0000006
+  },
+  "gpt-4-turbo": {
+    "input": 0.00001,
+    "output": 0.00003
+  },
+  "gemini-3.1-pro-preview": {
+    "input": 0.000002,
+    "output": 0.000012
+  },
+  "gemini-3.1-flash": {
+    "input": 0.0000009,
+    "output": 0.0000054
+  },
+  "gemini-3.1-flash-lite": {
+    "input": 0.000000125,
+    "output": 0.00000075
+  },
+  "gemini-2.5-pro": {
+    "input": 0.00000125,
+    "output": 0.000005
+  },
+  "gemini-2.5-flash": {
+    "input": 0.0000001,
+    "output": 0.0000004
+  },
+  "gemini-2.5-flash-lite": {
+    "input": 0.000000075,
+    "output": 0.0000003
+  },
+  "gemini-2.0-flash": {
+    "input": 0.0000005,
+    "output": 0.000001
+  },
+  "gemini-1.5-pro": {
+    "input": 0.0000035,
+    "output": 0.0000105
+  },
+  "gemini-1.5-flash": {
+    "input": 0.000000075,
+    "output": 0.0000003
+  },
+  "gemini-1.5-flash-8b": {
+    "input": 0.0000000375,
+    "output": 0.00000015
+  }
+}
